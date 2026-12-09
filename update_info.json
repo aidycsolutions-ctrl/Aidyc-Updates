@@ -1,19 +1,17 @@
 {
   "versions": {
-    "aidyc": "37.4",
+    "aidyc": "37.5",
     "updater": "2.9"
   },
   "assets": {
     "aidyc": {
-      "zip": "AidyC_37.4.zip",
-      "tag": "v37.4",
+      "zip": "AidyC_37.5.zip",
+      "tag": "v37.5",
       "padres": [
-        "Locurapaisava2",
         "carlosg",
-        "megapalomino",
         "megaremates"
       ],
-      "sha256": "bea4921e1e3c6bc662af842dfdd24d75ffb703c42ff48aa57a6f6a13040abca6"
+      "sha256": "8ec1e4caee7eab88cb4335d77688438c68d3fa96aecf5c0dce6c1ef8e81a1a4e"
     },
     "updater": {
       "zip": "updater_7.2.0.zip",
