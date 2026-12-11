@@ -8,10 +8,9 @@
       "zip": "AidyC_37.5.zip",
       "tag": "v37.5",
       "padres": [
-        "carlosg",
-        "megaremates"
+        "todos"
       ],
-      "sha256": "8ec1e4caee7eab88cb4335d77688438c68d3fa96aecf5c0dce6c1ef8e81a1a4e"
+      "sha256": "3a6daff63a98b9849d1b3d068b80133414684e566fb58bbe9eef1bc7201a6985"
     },
     "updater": {
       "zip": "updater_7.2.0.zip",
