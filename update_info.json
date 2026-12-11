@@ -1,16 +1,16 @@
 {
   "versions": {
-    "aidyc": "37.5",
+    "aidyc": "37.6",
     "updater": "2.9"
   },
   "assets": {
     "aidyc": {
-      "zip": "AidyC_37.5.zip",
-      "tag": "v37.5",
+      "zip": "AidyC_37.6.zip",
+      "tag": "v37.6",
       "padres": [
         "todos"
       ],
-      "sha256": "3a6daff63a98b9849d1b3d068b80133414684e566fb58bbe9eef1bc7201a6985"
+      "sha256": "6bf3685499b7a6a24d60f5cc8afa0c669d75bd4e74f9f25fa80e5c867e730d9d"
     },
     "updater": {
       "zip": "updater_7.2.0.zip",
