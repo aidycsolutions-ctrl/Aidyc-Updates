@@ -1,16 +1,17 @@
 {
   "versions": {
-    "aidyc": "37.6",
+    "aidyc": "37.7",
     "updater": "2.9"
   },
   "assets": {
     "aidyc": {
-      "zip": "AidyC_37.6.zip",
-      "tag": "v37.6",
+      "zip": "AidyC_37.7.zip",
+      "tag": "v37.7",
       "padres": [
-        "todos"
+        "Reports",
+        "carlosg"
       ],
-      "sha256": "6bf3685499b7a6a24d60f5cc8afa0c669d75bd4e74f9f25fa80e5c867e730d9d"
+      "sha256": "ab4c54aa44a69a60cc6069459de641757b9840d22b9f1129ed201486c1c33385"
     },
     "updater": {
       "zip": "updater_7.2.0.zip",
